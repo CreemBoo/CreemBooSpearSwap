@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lungeswapwindow",
+  "version": "${version}",
+  "name": "Lunge Swap Window",
+  "description": "Server-side: gives .CreemBoo a 40-tick lunge swap window.",
+  "authors": ["CreemBoo"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["com.creemboo.lungewindow.LungeSwapWindow"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
